@@ -1,7 +1,30 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
+*.py[cod]
 *$py.class
+.venv/
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# macos
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Downloaded models and datasets
+.cache/
+models/
+data/raw/
+
+# Temporary files
+*.log
 
 # C extensions
 *.so

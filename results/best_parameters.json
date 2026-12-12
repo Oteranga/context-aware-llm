@@ -1,0 +1,52 @@
+{
+    "M1": {
+        "embedding_threshold": null,
+        "margin": null,
+        "use_margin": false,
+        "nli_threshold": null,
+        "macro_f1": 0.9113790401215551,
+        "binary_f1": 0.8598130841121495,
+        "fpr": 0.22,
+        "exact_match": 0.83
+    },
+    "M2": {
+        "embedding_threshold": 0.7,
+        "margin": 0.08,
+        "use_margin": true,
+        "nli_threshold": null,
+        "macro_f1": 0.9138502066140964,
+        "binary_f1": 0.852017937219731,
+        "fpr": 0.28,
+        "exact_match": 0.815
+    },
+    "M3": {
+        "embedding_threshold": null,
+        "margin": null,
+        "use_margin": false,
+        "nli_threshold": 0.95,
+        "macro_f1": 0.9073717948717949,
+        "binary_f1": 0.847926267281106,
+        "fpr": 0.25,
+        "exact_match": 0.82
+    },
+    "M4": {
+        "embedding_threshold": 0.7,
+        "margin": 0.08,
+        "use_margin": true,
+        "nli_threshold": 0.95,
+        "macro_f1": 0.9098722275795564,
+        "binary_f1": 0.8407079646017699,
+        "fpr": 0.31,
+        "exact_match": 0.805
+    },
+    "M5": {
+        "embedding_threshold": 0.6,
+        "margin": 0.05,
+        "use_margin": true,
+        "nli_threshold": 0.9,
+        "macro_f1": 0.9167072379097696,
+        "binary_f1": 0.8558139534883721,
+        "fpr": 0.23,
+        "exact_match": 0.835
+    }
+}
